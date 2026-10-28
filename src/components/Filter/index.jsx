@@ -96,6 +96,20 @@ const Filter = ({
       col.dataIndex === "filterOnly"
   );
 
+  // ✅ same matching as Select's search (case/diacritic-insensitive, az letters)
+  const normalizeAz = (str) =>
+    str
+      .replace(/I/g, "i")
+      .toLocaleLowerCase("az")
+      .normalize("NFD")
+      .replace(/[̀-ͯ]/g, "")
+      .replace(/ç/g, "c")
+      .replace(/ş/g, "s")
+      .replace(/ğ/g, "g")
+      .replace(/ü/g, "u")
+      .replace(/ö/g, "o")
+      .replace(/ə/g, "e");
+
   const getFieldName = (col) => (col.queryName ? col.queryName : col.dataIndex);
 
   // ✅ dependent selects: a column with `dependsOn: "<parent field name>"`
@@ -190,18 +204,26 @@ const Filter = ({
                     <Option value=""></Option>
                     {(col?.selectData || []).map((option, i) => {
                       const isIdArray = Array.isArray(option.id);
+                      // ✅ children must be a single string for Select's search filter
+                      const vehicleInfo =
+                        option?.registrationNumber &&
+                        option?.brandId?.text &&
+                        option?.modelId?.text
+                          ? ` [${option.registrationNumber}] ${option.brandId.text} ${option.modelId.text}`
+                          : "";
+                      const optionText = `${option.name ?? ""} ${
+                        option.surname ?? ""
+                      } ${option.text ?? ""}${vehicleInfo}`
+                        .replace(/\s+/g, " ")
+                        .trim();
                       return (
                         <Option
                           key={i}
                           value={
                             isIdArray ? JSON.stringify(option.id) : option.id
                           }
-                          label={option.name}>
-                          {option.name} {option.surname} {option.text}
-                          {option?.registrationNumber &&
-                            option?.brandId?.text &&
-                            option?.modelId?.text &&
-                            ` [${option.registrationNumber}] ${option.brandId?.text} ${option.modelId?.text}`}
+                          label={optionText}>
+                          {optionText}
                         </Option>
                       );
                     })}
@@ -231,6 +253,11 @@ const Filter = ({
                   className={gridSpanClass}>
                   <TreeSelect
                     showSearch
+                    treeNodeFilterProp="title"
+                    filterTreeNode={(input, node) =>
+                      typeof node?.title === "string" &&
+                      normalizeAz(node.title).includes(normalizeAz(input))
+                    }
                     popupMatchSelectWidth={false}
                     allowClear
                     treeDefaultExpandAll
