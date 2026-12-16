@@ -1,8 +1,45 @@
-import React, { useState, useEffect } from "react";
+import React, { memo, useState, useEffect } from "react";
 import style from "./index.module.scss";
 import { Table as AntTable } from "antd";
 import { DragDropContext, Droppable, Draggable } from "react-beautiful-dnd";
 import Cookies from "js-cookie";
+
+const SKELETON_ROWS = Array.from({ length: 20 }, (_, i) => ({
+  key: `skeleton-${i}`,
+  className: `rowClassName1 ${style.skeleton_row}`,
+}));
+
+// Action columns are sized by their buttons: 40px holds one, 80px two, 150px four
+const ACTION_WIDTH = 37;
+
+const skeletonLineWidth = (col, colIndex, rowIndex) => {
+  // row numbers: one digit up to 9, then two
+  if (col.dataIndex === "num") return rowIndex < 9 ? 8 : 18;
+  // uneven widths (40-72%) so the lines read as text
+  return `${40 + ((rowIndex * 3 + colIndex * 2) % 5) * 8}%`;
+};
+
+// Skeleton rows have no real record, so the column's own callbacks must not run
+const toSkeletonColumn = (col, colIndex) => ({
+  ...col,
+  onCell: undefined,
+  // columns are rebuilt whenever a filter list loads; these cells never change
+  shouldCellUpdate: () => false,
+  render: (_, __, rowIndex) => (
+    <div className={style.skeleton_cell}>
+      {col.fixed === "right" ? (
+        Array.from({ length: Math.round(col.width / ACTION_WIDTH) }, (_, i) => (
+          <span key={i} className={style.skeleton_icon} />
+        ))
+      ) : (
+        <span
+          className={style.skeleton_line}
+          style={{ width: skeletonLineWidth(col, colIndex, rowIndex) }}
+        />
+      )}
+    </div>
+  ),
+});
 
 const Table = ({
   tableId,
@@ -14,6 +51,7 @@ const Table = ({
   big = false,
   isArchive = false,
   expanded,
+  loading = false,
   ...rest
 }) => {
   const getSavedOrder = (id) => {
@@ -206,16 +244,20 @@ const Table = ({
     },
   };
 
+  const visibleColumns = [
+    ...fixedLeftColumns,
+    ...draggableColumns,
+    ...fixedRightColumns,
+  ];
+
   return (
-    <div className={style.table_container}>
+    <div className={style.table_container} aria-busy={loading}>
       <AntTable
         rowClassName={(record) => record.className}
-        columns={[
-          ...fixedLeftColumns,
-          ...draggableColumns,
-          ...fixedRightColumns,
-        ]}
-        dataSource={dataSource}
+        columns={
+          loading ? visibleColumns.map(toSkeletonColumn) : visibleColumns
+        }
+        dataSource={loading ? SKELETON_ROWS : dataSource}
         pagination={false}
         components={components}
         scroll={{
@@ -248,4 +290,5 @@ const Table = ({
   );
 };
 
-export default Table;
+// Pages redraw on every request; the table only needs to when its props change
+export default memo(Table);

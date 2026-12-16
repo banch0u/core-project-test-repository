@@ -20,7 +20,7 @@ const Pagination = ({ onChange, page = 1, size = 10, total = 0, setSize }) => {
         className={style.pagination}
         current={Number(page)} // Ensure numeric values
         onChange={setPagination}
-        total={Number(total)} // Ensure numeric values
+        total={Number(total) || 0} // NaN until the first response
         showSizeChanger={false}
       />
       <div className="pagination_select">

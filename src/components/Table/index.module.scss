@@ -69,6 +69,60 @@
   //   }
   // }
 }
+.skeleton_row {
+  pointer-events: none;
+}
+.skeleton_cell {
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+.skeleton_line,
+.skeleton_icon {
+  background: #dde1e6;
+}
+.skeleton_line {
+  height: 10px;
+  border-radius: 5px;
+}
+.skeleton_icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 4px;
+}
+// One light moves over the whole table. Only transform is animated, so the
+// browser never repaints the (often 800+) cells for it.
+.table_container[aria-busy="true"] {
+  position: relative;
+  overflow: hidden;
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 40px 0 0;
+    z-index: 5;
+    pointer-events: none;
+    background: linear-gradient(
+      90deg,
+      transparent 20%,
+      rgba(255, 255, 255, 0.6) 50%,
+      transparent 80%
+    );
+    transform: translateX(-100%);
+    animation: skeleton_sweep 1.8s linear infinite;
+  }
+}
+@keyframes skeleton_sweep {
+  to {
+    transform: translateX(100%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .table_container[aria-busy="true"]::after {
+    animation: none;
+  }
+}
 .draggableHeader {
   background: #fff;
   z-index: 2;
