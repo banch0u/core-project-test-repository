@@ -1,9 +1,13 @@
 {
   "name": "@banch0u/core-project-test-repository",
-  "version": "2.3.30",
+  "version": "2.3.31",
   "description": "Shared core features for all projects",
   "main": "dist/index.js",
-  "sideEffects": ["*.css", "*.scss", "*.less"],
+  "sideEffects": [
+    "*.css",
+    "*.scss",
+    "*.less"
+  ],
   "files": [
     "dist"
   ],
