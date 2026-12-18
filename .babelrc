@@ -1,6 +1,6 @@
 {
   "presets": [
-    ["@babel/preset-env", { "modules": false }],
+    ["@babel/preset-env", { "modules": false, "targets": "> 0.2%, not dead, not op_mini all" }],
     "@babel/preset-react"
   ],
   "plugins": ["@babel/plugin-transform-runtime"]

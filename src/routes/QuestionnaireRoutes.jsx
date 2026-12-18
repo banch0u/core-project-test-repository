@@ -1,60 +1,6 @@
-// ---- generated import by questionnaireGenerator: inventoryPackageTypes ----
-import QuestionnairesinventoryPackageTypesContent from "../pages/Questionnnaires/QuestionnairesinventoryPackageTypesContent";
-
-// ---- generated import by questionnaireGenerator: InventoryTechnicalDetails ----
-import QuestionnairesInventoryTechnicalDetailsContent from "../pages/Questionnnaires/QuestionnairesInventoryTechnicalDetailsContent";
-
-// ---- generated import by questionnaireGenerator: VendorCategories ----
-import QuestionnairesVendorCategoriesContent from "../pages/Questionnnaires/QuestionnairesVendorCategoriesContent";
-
-// ---- generated import by questionnaireGenerator: Attestations ----
-import QuestionnairesAttestationsContent from "../pages/Questionnnaires/QuestionnairesAttestationsContent";
-
-// ---- generated import by questionnaireGenerator: Pentions ----
-import QuestionnairesPentionsContent from "../pages/Questionnnaires/QuestionnairesPentionsContent";
-
-// ---- generated import by questionnaireGenerator: Projects ----
-import QuestionnairesProjectsContent from "../pages/Questionnnaires/QuestionnairesProjectsContent";
-
-// ---- generated import by questionnaireGenerator: Customers ----
-import QuestionnairesCustomersContent from "../pages/Questionnnaires/QuestionnairesCustomersContent";
-
-// ---- generated import by questionnaireGenerator: InventoryBrands ----
-import QuestionnairesInventoryBrandsContent from "../pages/Questionnnaires/QuestionnairesInventoryBrandsContent";
-
-// ---- generated import by questionnaireGenerator: InventoryCategories ----
-import QuestionnairesInventoryCategoriesContent from "../pages/Questionnnaires/QuestionnairesInventoryCategoriesContent";
-
-// ---- generated import by questionnaireGenerator: InventoryModels ----
-import QuestionnairesInventoryModelsContent from "../pages/Questionnnaires/QuestionnairesInventoryModelsContent";
-
-// ---- generated import by questionnaireGenerator: BudgetComponents ----
-import QuestionnairesBudgetComponentsContent from "../pages/Questionnnaires/QuestionnairesBudgetComponentsContent";
-
-// ---- generated import by questionnaireGenerator: Departments ----
-import QuestionnairesDepartmentsContent from "../pages/Questionnnaires/QuestionnairesDepartmentsContent";
-
-// ---- generated import by questionnaireGenerator: ContractTopics ----
-import QuestionnairesContractTopicsContent from "../pages/Questionnnaires/QuestionnairesContractTopicsContent";
-
-// ---- generated import by questionnaireGenerator: ContractTypesSubtypes ----
-import QuestionnairesContractTypesSubtypesContent from "../pages/Questionnnaires/QuestionnairesContractTypesSubtypesContent";
-
-// ---- generated import by questionnaireGenerator: DefaultAgreementPlans ----
-import QuestionnairesDefaultAgreementPlansContent from "../pages/Questionnnaires/QuestionnairesDefaultAgreementPlansContent";
-
-// ---- generated import by questionnaireGenerator: RouteLocations ----
-import QuestionnairesRouteLocationsContent from "../pages/Questionnnaires/QuestionnairesRouteLocationsContent";
-
-// ---- generated import by questionnaireGenerator: InternalStructure ----
-import QuestionnairesInternalStructureContent from "../pages/Questionnnaires/QuestionnairesInternalStructureContent";
-
-// ---- generated import by questionnaireGenerator: Owners ----
-import QuestionnairesOwnersContent from "../pages/Questionnnaires/QuestionnairesOwnersContent";
-
-import React from "react";
+import React, { lazy } from "react";
 import {
-  Route } from "react-router-dom";import QuestionnairesLayout from "../layout/QuestionnairesLayout";import Questionnnaires from "../pages/Questionnnaires";import QuestionnairesTopicContent from "../pages/Questionnnaires/QuestionnairesTopicContent";import QuestionnairesSubtopicContent from "../pages/Questionnnaires/QuestionnairesSubtopicContent";import QuestionnairesExecutionRulesContent from "../pages/Questionnnaires/QuestionnairesExecutionRulesContent";import QuestionnairesDocumentRecieveMethodsContent from "../pages/Questionnnaires/QuestionnairesDocumentRecieveMethodsContent";import QuestionnairesDocumentTypeContent from "../pages/Questionnnaires/QuestionnairesDocumentTypeContent";import QuestionnairesCountriesContent from "../pages/Questionnnaires/QuestionnairesCountriesContent";import QuestionnairesOrganizationsContent from "../pages/Questionnnaires/QuestionnairesOrganizationsContent";import QuestionnairesStructuresContent from "../pages/Questionnnaires/QuestionnairesStructuresContent";import QuestionnairesApplicationFormContent from "../pages/Questionnnaires/QuestionnairesApplicationFormContent";import QuestionnairesDocumentWhomContent from "../pages/Questionnnaires/QuestionnairesDocumentWhomContent";import QuestionnairesMarginNoteTextsContent from "../pages/Questionnnaires/QuestionnairesMarginNoteTextsContent";import QuestionnairesBrandsContent from "../pages/Questionnnaires/QuestionnairesBrandsContent";import QuestionnairesChassisTypesContent from "../pages/Questionnnaires/QuestionnairesChassisTypesContent";import QuestionnairesColorsContent from "../pages/Questionnnaires/QuestionnairesColorsContent";import {  QUESTIONNAIRES_TOPIC,
+  Route } from "react-router-dom";import QuestionnairesLayout from "../layout/QuestionnairesLayout";import Questionnnaires from "../pages/Questionnnaires";import {  QUESTIONNAIRES_TOPIC,
   QUESTIONNAIRES_SUBTOPIC,
   QUESTIONNAIRES_EXECUTION_RULES,
   QUESTIONNAIRES_DOCUMENT_RECIEVE_METHODS,
@@ -140,65 +86,94 @@ import {
   QUESTIONNAIRES_VENDORCATEGORIES,
   QUESTIONNAIRES_ATTESTATIONS
 } from "../utils/path";
-import QuestionnairesEngineTypesContent from "../pages/Questionnnaires/QuestionnairesEngineTypesContent";
-import QuestionnairesGearboxTypesContent from "../pages/Questionnnaires/QuestionnairesGearboxTypesContent";
-import QuestionnairesModelsContent from "../pages/Questionnnaires/QuestionnairesModelsContent";
-import QuestionnairesOwnershipTypesContent from "../pages/Questionnnaires/QuestionnairesOwnershipTypesContent";
-import QuestionnairesTransmitterTypesContent from "../pages/Questionnnaires/QuestionnairesTransmitterTypesContent";
-import QuestionnairesVehicleTypesContent from "../pages/Questionnnaires/QuestionnairesVehicleTypesContent";
-import QuestionnairesIssuedAuthoritiesContent from "../pages/Questionnnaires/QuestionnairesIssuedAuthoritiesContent";
-import QuestionnairesAcademicdegreesContent from "../pages/Questionnnaires/QuestionnairesAcademicdegreesContent";
-import QuestionnairesDisabilitystatusesContent from "../pages/Questionnnaires/QuestionnairesDisabilitystatusesContent";
-import QuestionnairesHonorarytitlesContent from "../pages/Questionnnaires/QuestionnairesHonorarytitlesContent";
-import QuestionnairesMilitarystaffsContent from "../pages/Questionnnaires/QuestionnairesMilitarystaffsContent";
-import QuestionnairesMilitarycategoriesContent from "../pages/Questionnnaires/QuestionnairesMilitarycategoriesContent";
-import QuestionnairesMilitaryranksContent from "../pages/Questionnnaires/QuestionnairesMilitaryranksContent";
-import QuestionnairesMilitarygroupsContent from "../pages/Questionnnaires/QuestionnairesMilitarygroupsContent";
-import QuestionnairesGeneralstructurestatusesContent from "../pages/Questionnnaires/QuestionnairesGeneralstructurestatusesContent";
-import QuestionnairesWorkschedulesContent from "../pages/Questionnnaires/QuestionnairesWorkschedulesContent";
-import QuestionnairesSpecializationsContent from "../pages/Questionnnaires/QuestionnairesSpecializationsContent";
-import QuestionnairesWarparticipantsContent from "../pages/Questionnnaires/QuestionnairesWarparticipantsContent";
-import QuestionnairesGeneralstructuretypesContent from "../pages/Questionnnaires/QuestionnairesGeneralstructuretypesContent";
-import QuestionnairesEducationinstitutionsContent from "../pages/Questionnnaires/QuestionnairesEducationinstitutionsContent";
-import QuestionnairesEducationpaymentsContent from "../pages/Questionnnaires/QuestionnairesEducationpaymentsContent";
-import QuestionnairesEducationlevelsContent from "../pages/Questionnnaires/QuestionnairesEducationlevelsContent";
-import QuestionnairesReprimandtypesContent from "../pages/Questionnnaires/QuestionnairesReprimandtypesContent";
-import QuestionnairesSpecialdaysContent from "../pages/Questionnnaires/QuestionnairesSpecialdaysContent";
-import QuestionnairesCategoriesContent from "../pages/Questionnnaires/QuestionnairesCategoriesContent";
-import QuestionnairesRegionsContent from "../pages/Questionnnaires/QuestionnairesRegionsContent";
-import QuestionnairesAreasContent from "../pages/Questionnnaires/QuestionnairesAreasContent";
-import QuestionnairesCompaniesContent from "../pages/Questionnnaires/QuestionnairesCompaniesContent";
-import QuestionnairesPositionsContent from "../pages/Questionnnaires/QuestionnairesPositionsContent";
-import QuestionnairesHallsContent from "../pages/Questionnnaires/QuestionnairesHallsContent";
-import QuestionnairesDrivingcategoriesContent from "../pages/Questionnnaires/QuestionnairesDrivingcategoriesContent";
 import QuestionnairesEmployeeConfigurations from "../pages/Questionnnaires/QuestionnairesEmployeeConfigurations";
-import QuestionnairesContragenttypesContent from "../pages/Questionnnaires/QuestionnairesContragenttypesContent";
-import QuestionnairesContracttypesContent from "../pages/Questionnnaires/QuestionnairesContracttypesContent";
-import QuestionnairesContractcurrenciesContent from "../pages/Questionnnaires/QuestionnairesContractcurrenciesContent";
-import QuestionnairesOrdersContent from "../pages/Questionnnaires/QuestionnairesOrdersContent";
-import QuestionnairesWorkModesContent from "../pages/Questionnnaires/QuestionnairesWorkModesContent";
-import QuestionnairesVehicleCategoriesContent from "../pages/Questionnnaires/QuestionnairesVehicleCategoriesContent";
-import QuestionnairesChemicalsContent from "../pages/Questionnnaires/QuestionnairesChemicalsContent";
-import QuestionnairesRepairTypesContent from "../pages/Questionnnaires/QuestionnairesRepairTypesContent";
-import QuestionnairesDetailPartsContent from "../pages/Questionnnaires/QuestionnairesDetailPartsContent";
-import QuestionnairesMeasurementTypesContent from "../pages/Questionnnaires/QuestionnairesMeasurementTypesContent";
-import QuestionnairesRepairmentWorkTypesContent from "../pages/Questionnnaires/QuestionnairesRepairmentWorkTypesContent";
-import QuestionnairesPenaltyTypesContent from "../pages/Questionnnaires/QuestionnairesPenaltyTypesContent";
-import QuestionnairesCrushReasonsContent from "../pages/Questionnnaires/QuestionnairesCrushReasonsContent";
 import QuestionnairesInsurancetypesContents from "../pages/Questionnnaires/QuestionnairesInsurancetypesContent";
-import QuestionnairesExtraServicesContent from "../pages/Questionnnaires/QuestionnairesExtraServicesContent";
-import QuestionnairesFuelTypesContent from "../pages/Questionnnaires/QuestionnairesFuelTypesContent";
-import QuestionnairesOilFieldsContent from "../pages/Questionnnaires/QuestionnairesOilFieldsContent";
-import QuestionnairesVehicleGroupsContent from "../pages/Questionnnaires/QuestionnairesVehicleGroupsContent";
 
-// ---- generated import by questionnaireGenerator: Field ----
-import QuestionnairesFieldContent from "../pages/Questionnnaires/QuestionnairesFieldContent";
-
-// ---- generated import by questionnaireGenerator: Well ----
-import QuestionnairesWellContent from "../pages/Questionnnaires/QuestionnairesWellContent";
-
-// ---- generated import by questionnaireGenerator: Barrel ----
-import QuestionnairesBarrelContent from "../pages/Questionnnaires/QuestionnairesBarrelContent";
+// Each questionnaire page loads when it is first opened, not with the app.
+// questionnaireGenerator adds new pages to this block.
+const QuestionnairesinventoryPackageTypesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesinventoryPackageTypesContent"));
+const QuestionnairesInventoryTechnicalDetailsContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesInventoryTechnicalDetailsContent"));
+const QuestionnairesVendorCategoriesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesVendorCategoriesContent"));
+const QuestionnairesAttestationsContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesAttestationsContent"));
+const QuestionnairesPentionsContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesPentionsContent"));
+const QuestionnairesProjectsContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesProjectsContent"));
+const QuestionnairesCustomersContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesCustomersContent"));
+const QuestionnairesInventoryBrandsContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesInventoryBrandsContent"));
+const QuestionnairesInventoryCategoriesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesInventoryCategoriesContent"));
+const QuestionnairesInventoryModelsContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesInventoryModelsContent"));
+const QuestionnairesBudgetComponentsContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesBudgetComponentsContent"));
+const QuestionnairesDepartmentsContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesDepartmentsContent"));
+const QuestionnairesContractTopicsContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesContractTopicsContent"));
+const QuestionnairesContractTypesSubtypesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesContractTypesSubtypesContent"));
+const QuestionnairesDefaultAgreementPlansContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesDefaultAgreementPlansContent"));
+const QuestionnairesRouteLocationsContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesRouteLocationsContent"));
+const QuestionnairesInternalStructureContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesInternalStructureContent"));
+const QuestionnairesOwnersContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesOwnersContent"));
+const QuestionnairesTopicContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesTopicContent"));
+const QuestionnairesSubtopicContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesSubtopicContent"));
+const QuestionnairesExecutionRulesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesExecutionRulesContent"));
+const QuestionnairesDocumentRecieveMethodsContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesDocumentRecieveMethodsContent"));
+const QuestionnairesDocumentTypeContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesDocumentTypeContent"));
+const QuestionnairesCountriesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesCountriesContent"));
+const QuestionnairesOrganizationsContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesOrganizationsContent"));
+const QuestionnairesStructuresContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesStructuresContent"));
+const QuestionnairesApplicationFormContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesApplicationFormContent"));
+const QuestionnairesDocumentWhomContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesDocumentWhomContent"));
+const QuestionnairesMarginNoteTextsContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesMarginNoteTextsContent"));
+const QuestionnairesBrandsContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesBrandsContent"));
+const QuestionnairesChassisTypesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesChassisTypesContent"));
+const QuestionnairesColorsContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesColorsContent"));
+const QuestionnairesEngineTypesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesEngineTypesContent"));
+const QuestionnairesGearboxTypesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesGearboxTypesContent"));
+const QuestionnairesModelsContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesModelsContent"));
+const QuestionnairesOwnershipTypesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesOwnershipTypesContent"));
+const QuestionnairesTransmitterTypesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesTransmitterTypesContent"));
+const QuestionnairesVehicleTypesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesVehicleTypesContent"));
+const QuestionnairesIssuedAuthoritiesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesIssuedAuthoritiesContent"));
+const QuestionnairesAcademicdegreesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesAcademicdegreesContent"));
+const QuestionnairesDisabilitystatusesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesDisabilitystatusesContent"));
+const QuestionnairesHonorarytitlesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesHonorarytitlesContent"));
+const QuestionnairesMilitarystaffsContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesMilitarystaffsContent"));
+const QuestionnairesMilitarycategoriesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesMilitarycategoriesContent"));
+const QuestionnairesMilitaryranksContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesMilitaryranksContent"));
+const QuestionnairesMilitarygroupsContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesMilitarygroupsContent"));
+const QuestionnairesGeneralstructurestatusesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesGeneralstructurestatusesContent"));
+const QuestionnairesWorkschedulesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesWorkschedulesContent"));
+const QuestionnairesSpecializationsContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesSpecializationsContent"));
+const QuestionnairesWarparticipantsContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesWarparticipantsContent"));
+const QuestionnairesGeneralstructuretypesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesGeneralstructuretypesContent"));
+const QuestionnairesEducationinstitutionsContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesEducationinstitutionsContent"));
+const QuestionnairesEducationpaymentsContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesEducationpaymentsContent"));
+const QuestionnairesEducationlevelsContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesEducationlevelsContent"));
+const QuestionnairesReprimandtypesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesReprimandtypesContent"));
+const QuestionnairesSpecialdaysContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesSpecialdaysContent"));
+const QuestionnairesCategoriesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesCategoriesContent"));
+const QuestionnairesRegionsContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesRegionsContent"));
+const QuestionnairesAreasContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesAreasContent"));
+const QuestionnairesCompaniesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesCompaniesContent"));
+const QuestionnairesPositionsContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesPositionsContent"));
+const QuestionnairesHallsContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesHallsContent"));
+const QuestionnairesDrivingcategoriesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesDrivingcategoriesContent"));
+const QuestionnairesContragenttypesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesContragenttypesContent"));
+const QuestionnairesContracttypesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesContracttypesContent"));
+const QuestionnairesContractcurrenciesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesContractcurrenciesContent"));
+const QuestionnairesOrdersContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesOrdersContent"));
+const QuestionnairesWorkModesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesWorkModesContent"));
+const QuestionnairesVehicleCategoriesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesVehicleCategoriesContent"));
+const QuestionnairesChemicalsContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesChemicalsContent"));
+const QuestionnairesRepairTypesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesRepairTypesContent"));
+const QuestionnairesDetailPartsContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesDetailPartsContent"));
+const QuestionnairesMeasurementTypesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesMeasurementTypesContent"));
+const QuestionnairesRepairmentWorkTypesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesRepairmentWorkTypesContent"));
+const QuestionnairesPenaltyTypesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesPenaltyTypesContent"));
+const QuestionnairesCrushReasonsContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesCrushReasonsContent"));
+const QuestionnairesExtraServicesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesExtraServicesContent"));
+const QuestionnairesFuelTypesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesFuelTypesContent"));
+const QuestionnairesOilFieldsContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesOilFieldsContent"));
+const QuestionnairesVehicleGroupsContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesVehicleGroupsContent"));
+const QuestionnairesFieldContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesFieldContent"));
+const QuestionnairesWellContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesWellContent"));
+const QuestionnairesBarrelContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesBarrelContent"));
 
 export const questionnairesRoutes = (allowed) => {
   return (

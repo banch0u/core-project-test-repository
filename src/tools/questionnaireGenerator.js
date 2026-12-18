@@ -939,11 +939,12 @@ try {
     }
 
     // 6.b add component import (separate import line), marker-protected
-    const componentImportLine = `import Questionnaires${questionnaireName}Content from "../pages/Questionnnaires/Questionnaires${questionnaireName}Content";\n`;
+    // Pages are lazy so each one loads on first open, not with the app
+    const componentImportLine = `const Questionnaires${questionnaireName}Content = lazy(() => import("../pages/Questionnnaires/Questionnaires${questionnaireName}Content"));\n`;
     const importMarker = `// ---- generated import by questionnaireGenerator: ${questionnaireName} ----`;
     if (!routesContent.includes(componentImportLine.trim())) {
-      // try insert near other Questionnnaires imports
-      const pagesImportRegex = /(import\s+[^;]*\.\.\/pages\/Questionnnaires[^;]*;\n)/g;
+      // insert after the last lazy page declaration
+      const pagesImportRegex = /(const\s+Questionnaires\w*Content\s*=\s*lazy\([^;]*;\r?\n)/g;
       let lastMatch;
       while (true) {
         const m = pagesImportRegex.exec(routesContent);
