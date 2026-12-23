@@ -84,7 +84,8 @@ import {
   QUESTIONNAIRES_INVENTORYPACKAGETYPES,
   QUESTIONNAIRES_INVENTORYTECHNICALDETAILS,
   QUESTIONNAIRES_VENDORCATEGORIES,
-  QUESTIONNAIRES_ATTESTATIONS
+  QUESTIONNAIRES_ATTESTATIONS,
+  QUESTIONNAIRES_OILTYPES
 } from "../utils/path";
 import QuestionnairesEmployeeConfigurations from "../pages/Questionnnaires/QuestionnairesEmployeeConfigurations";
 import QuestionnairesInsurancetypesContents from "../pages/Questionnnaires/QuestionnairesInsurancetypesContent";
@@ -174,6 +175,9 @@ const QuestionnairesVehicleGroupsContent = lazy(() => import("../pages/Questionn
 const QuestionnairesFieldContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesFieldContent"));
 const QuestionnairesWellContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesWellContent"));
 const QuestionnairesBarrelContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesBarrelContent"));
+
+// ---- generated import by questionnaireGenerator: Oiltypes ----
+const QuestionnairesOiltypesContent = lazy(() => import("../pages/Questionnnaires/QuestionnairesOiltypesContent"));
 
 export const questionnairesRoutes = (allowed) => {
   return (
@@ -545,6 +549,11 @@ export const questionnairesRoutes = (allowed) => {
         <Route 
           path={QUESTIONNAIRES_ATTESTATIONS} 
           element={<QuestionnairesAttestationsContent />} 
+        />
+
+        <Route 
+          path={QUESTIONNAIRES_OILTYPES} 
+          element={<QuestionnairesOiltypesContent />} 
         />
 </Route>
     </>

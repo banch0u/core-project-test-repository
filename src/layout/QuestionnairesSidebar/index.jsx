@@ -1,9 +1,8 @@
 import React, { useState } from "react";
-import { Link } from "react-router-dom";
-import style from "./index.module.scss";
-import { Layout, Menu, Input } from "antd";
 import {
-  QUESTIONNAIRES_ACADEMIC_DEGREES,
+  Link } from "react-router-dom";import style from "./index.module.scss";import { Layout,
+  Menu,
+  Input } from "antd";import {  QUESTIONNAIRES_ACADEMIC_DEGREES,
   QUESTIONNAIRES_APPLICATION_FORMS,
   QUESTIONNAIRES_AREAS,
   QUESTIONNAIRES_BRANDS,
@@ -88,6 +87,7 @@ import {
   QUESTIONNAIRES_INVENTORYTECHNICALDETAILS,
   QUESTIONNAIRES_VENDORCATEGORIES,
   QUESTIONNAIRES_ATTESTATIONS,
+  QUESTIONNAIRES_OILTYPES
 } from "../../utils/path";
 
 import { SearchIcon } from "../../assets/icons";
@@ -566,7 +566,14 @@ const QuestionnairesSidebar = ({ selectedKey, allowed = [] }) => {
       link: QUESTIONNAIRES_ATTESTATIONS,
     },
     // ---- generated sidebar item by questionnaireGenerator: Attestations ----
-  ];
+  
+    {
+      key: "oiltypes", //delete the "/" at the start of string 
+      label: "Yağ növləri", 
+      link: QUESTIONNAIRES_OILTYPES, 
+},
+// ---- generated sidebar item by questionnaireGenerator: Oiltypes ----
+];
 
   const sortedItems = items.sort((a, b) =>
     (a.label || "").localeCompare(b.label || "", lang),

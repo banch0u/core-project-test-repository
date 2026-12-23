@@ -7,6 +7,7 @@ const initialState = {
   viewMoreModalVisible: false,
   deleteModalVisible: false,
   topicsRender: false,
+  OiltypesRender: false,
   AttestationsRender: false,
   VendorCategoriesRender: false,
   InventoryTechnicalDetailsRender: false,
@@ -99,6 +100,10 @@ export const global = createSlice({
   name: "global",
   initialState,
   reducers: {
+    setOiltypesRender: (state, { payload }) => {
+      state.OiltypesRender = payload;
+    },
+
     setAttestationsRender: (state, { payload }) => {
       state.AttestationsRender = payload;
     },
@@ -402,6 +407,7 @@ export const global = createSlice({
 export const {
   setLoading,
   setNotificationsRender,
+  setOiltypesRender,
   setAttestationsRender,
   setVendorCategoriesRender,
   setInventoryTechnicalDetailsRender,

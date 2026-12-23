@@ -7,9 +7,9 @@ const fs = require("fs");
 const path = require("path");
 
 ////////// === CONFIG === //////////
-const questionnaireName = "Attestations"; // change as needed
-const constantColumnName = "Sertifikat növləri"; // change as needed
-const endpointName = "/attestations"; // change as needed (should match backend endpoint)
+const questionnaireName = "Oiltypes"; // change as needed
+const constantColumnName = "Yağ növləri"; // change as needed
+const endpointName = "/oiltypes"; // change as needed (should match backend endpoint)
 ///////////////////////////////////
 
 const upperName = questionnaireName.toUpperCase();
@@ -28,7 +28,7 @@ import style from "../Questionnaires.module.scss";
 import { Form, Input, Layout } from "antd";
 import { PlusIcon } from "../../../assets/icons";
 import FormModal from "../../../components/FormModal";
-import { useDispatch, useSelector } from "react-redux";
+import { useDispatch, useSelector } from  "react-redux";
 import Delete from "../../../components/Delete/Delete";
 import DeleteModal from "../../../components/DeleteModal/DeleteModal";
 import Success from "../../../components/Success/Success";
